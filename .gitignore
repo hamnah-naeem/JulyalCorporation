@@ -41,11 +41,11 @@ Thumbs.db
 .vite
 
 # Private images 
-src/assets/logo.png
-public/logo.png
-public/favicon.ico
-public/favicon-32x32.png
-public/favicon-16x16.png
+src/assets/logo-new.png
+public/logo-new.png
+public/favicon-new.ico
+public/favicon-new-32x32.png
+public/favicon-new-16x16.png
 src/assets/anwar-team.jpg
 src/assets/fahad-team.jpg
 src/assets/ziafat-team.jpg

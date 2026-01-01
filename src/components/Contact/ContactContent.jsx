@@ -114,7 +114,6 @@ export default function ContactContent() {
               </div>
               <div>
                 <h3 className="font-semibold text-gray-900">Phone</h3>
-                <p className="text-gray-600">+92 3378341234</p>
                 <p className="text-gray-600">+92 3015665255</p>
                 <p className="text-gray-600">+92 3459104711</p>
               </div>

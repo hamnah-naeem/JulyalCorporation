@@ -74,8 +74,6 @@ export default function Footer() {
                 </div>
                 <div className="text-sm">
                   <span className="block">
-                     +92 3378341234
-                     <br />
                      +92 3015665255 
                      <br />
                      +92 3459104711

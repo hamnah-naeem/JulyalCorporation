@@ -1,6 +1,6 @@
 import { Link, useLocation } from "react-router-dom";
 import { useState, useEffect } from "react";
-import logoIcon from "../assets/logo.png";
+import logoIcon from "../assets/logo-new.png";
 
 export default function Header() {
   const location = useLocation();
