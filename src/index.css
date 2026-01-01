@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@layer utilities {
+  /* Custom equal shadow on all sides - creates equal shadow distribution */
+  .shadow-equal {
+    box-shadow: 0 0 8px 0 rgba(0, 0, 0, 0.08);
+  }
+  
+  .shadow-equal-md {
+    box-shadow: 0 0 12px 0 rgba(0, 0, 0, 0.12);
+  }
+  
+  /* Hover state for equal shadows */
+  .hover-shadow-equal-md:hover {
+    box-shadow: 0 0 12px 0 rgba(0, 0, 0, 0.12);
+  }
+  
+  .group-hover-shadow-equal-md.group:hover {
+    box-shadow: 0 0 12px 0 rgba(0, 0, 0, 0.12);
+  }
+}
