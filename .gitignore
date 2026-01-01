@@ -50,6 +50,6 @@ src/assets/anwar-team.jpg
 src/assets/fahad-team.jpg
 src/assets/ziafat-team.jpg
 
-# Server configuration files 
+# Server configuration file
 public/.htaccess
 
