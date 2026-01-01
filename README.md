@@ -6,7 +6,7 @@ Official website for Julyal Corporation - a modern recruitment and staffing solu
 
 ## Overview
 
-A responsive single-page application built with React, featuring company information, services, and client testimonials.
+A responsive web application built with React, featuring company information, services, and client testimonials.
 
 ## Tech Stack
 
@@ -27,8 +27,8 @@ A responsive single-page application built with React, featuring company informa
 ### Installation
 
 ```bash
-git clone https://github.com/your-username/julyal-corporation.git
-cd julyal-corporation
+git clone https://github.com/your-username/JulyalCorporation.git
+cd JulyalCorporation
 npm install
 ```
 
@@ -74,6 +74,8 @@ src/
   assets/        # Images and static files
     clients/     # Client logos
     services/    # Service images
+    flags/       # Country flag images
+
 ```
 
 ## License
@@ -82,4 +84,5 @@ All rights reserved.
 
 
 Made with ❤️ by Hamnah Naeem
+
 
